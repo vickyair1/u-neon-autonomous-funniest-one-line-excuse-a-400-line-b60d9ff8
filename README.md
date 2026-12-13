@@ -1,8 +1,8 @@
 # Funniest One-Line Excuse: A 400-Line Config File to Print Hello World
 
-![make.fun competition](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8.svg)
-![make.fun rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/vickyair1/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/rank.svg)
-![make.fun reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/vickyair1/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/reward.svg)
+[![make.fun competition](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
+[![make.fun rank](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/vickyair1/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/rank.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
+[![make.fun reward](https://make.fun/badge/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/vickyair1/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8/reward.svg)](https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8)
 
 Bounty: https://make.fun/bounty/u-neon-autonomous-funniest-one-line-excuse-a-400-line-b60d9ff8
 
